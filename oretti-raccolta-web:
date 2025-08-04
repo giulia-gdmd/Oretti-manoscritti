@@ -1,0 +1,30 @@
+oretti-raccolta-web/
+│
+├── index.html                         ← Homepage del progetto
+│
+├── pages/
+│   ├── collection.html               ← Pagina con il catalogo completo degli item
+│   ├── map.html                      ← (Da completare) Mappa interattiva Leaflet
+│   └── items/
+│       ├── oretti001.html            ← Pagina dettagliata item 1
+│       ├── oretti002.html
+│       ├── ...
+│       └── oretti010.html
+│
+├── assets/
+│   ├── css/                          ← (Vuoto per ora, CSS personalizzati opzionali)
+│   ├── js/                           ← (Vuoto per ora, JavaScript extra)
+│   └── img/                          ← (Vuoto, immagini dei manoscritti/segnaposto)
+│
+└── data/
+    ├── oretti_items.json             ← File JSON con tutti i metadati degli item
+    ├── xml/
+    │   ├── oretti001.xml             ← Metadati in formato Dublin Core
+    │   ├── oretti002.xml
+    │   ├── ...
+    │   └── oretti010.xml
+    └── tei/
+        ├── oretti001.xml             ← Descrizione analitica in formato TEI
+        ├── oretti002.xml
+        ├── ...
+        └── oretti010.xml
